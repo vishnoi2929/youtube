@@ -160,9 +160,9 @@ def main():
         
     formatted_reply = twitter_reply_template.replace("[VIDEO_URL]", video_url)
     
-    accounts = utils.load_list_file("02_Twitter_Accounts_Part3.txt")
+    accounts = utils.load_list_file("02_Twitter_Accounts.txt")
     if not accounts:
-        print("No Twitter accounts found in 02_Twitter_Accounts_Part3.txt.")
+        print("No Twitter accounts found in 02_Twitter_Accounts.txt.")
         sys.exit(1)
         
     driver = utils.get_stealth_driver()
