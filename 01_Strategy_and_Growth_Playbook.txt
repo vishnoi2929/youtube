@@ -1,0 +1,129 @@
+================================================================================
+                    NEON UNVEILED - USA YOUTUBE GROWTH PLAYBOOK
+================================================================================
+
+This playbook compiles our exact growth strategies, algorithm hacks, and upload 
+settings. Use it daily to launch your videos and track your views.
+
+--------------------------------------------------------------------------------
+1. CHANNEL TARGETING & SETUP SETTINGS (US MARKET)
+--------------------------------------------------------------------------------
+To capture high-paying US advertisers (CPM $10 - $25), always use these settings 
+in YouTube Studio during upload:
+
+*   Default Upload Language: English (United States)
+*   Title & Description Language: English (United States)
+*   Video Location (SHOW MORE section): United States (or Washington D.C. / Nevada)
+*   Audience: "No, it's not made for kids" (Allows comments & high-paying ads)
+*   Category: Science & Technology (or Entertainment)
+*   Standard upload scheduling: 
+    *   Target USA wake/browse hours: 6:00 PM to 9:00 PM EST (Eastern Time)
+    *   Indian Scheduling Time: 3:30 AM to 6:30 AM IST (Next morning)
+
+--------------------------------------------------------------------------------
+2. THE ALGORITHM GROWTH HACKS
+--------------------------------------------------------------------------------
+
+HACK 1: THE SHORTS LOOPBACK (Zero-sharing view generator)
+This is your primary view engine.
+1. In Clipchamp, change your project aspect ratio to 9:16 (Vertical).
+2. Cut the video down to the most intense 30-45 seconds (Case 409 pilot chase).
+3. Export and upload as a YouTube Short.
+4. In YouTube Studio, go to the Short's Details and click the "Related Video" box.
+5. Select your long-form video. This places a direct link on the Short directing 
+   viewers to your main video, funneling high-retention traffic automatically.
+
+HACK 2: GEOGRAPHIC SIGNAL PROTECTION
+*   WARNING: Do NOT share your video link on your personal WhatsApp or with 
+    friends/family in India. If you do, the algorithm will label your channel 
+    for Indian audiences, dropping your CPM from $15 down to $1.
+*   Keep your traffic US-centric by seeding only on US-centric communities.
+
+HACK 3: INTERACTION VELOCITY HACK
+Immediately after uploading, write a pinned comment on your own video, like and 
+heart it:
+*   Comment: "Do you think Case 409 is proof of alien technology, or is it just 
+    US military black-project tech? Let me know your theories below."
+*   Why: This forces viewers to scroll down and leave comments, telling the 
+    algorithm the video is highly engaging.
+
+--------------------------------------------------------------------------------
+3. SOCIAL PROMOTION LAUNCHERS
+--------------------------------------------------------------------------------
+Use the double-clickable batch files in your folder to launch promotions in 3 seconds:
+
+*   double_click_to_post.bat -> No longer needed. Use files below.
+*   reddit_post.bat -> Opens r/UAP, r/UFOB, r/aliens, and r/ufo pre-filled.
+*   twitter_post.bat -> Copies the reply text below to your clipboard and opens 
+    trending UAP profiles (Jeremy Corbell, Ross Coulthart, The Black Vault).
+    *   Twitter Reply Text: "This matches what’s coming out in the new PURSUE files. Case 409 cockpit telemetry is wild. I mapped out the declassified radar logs and pilot transcripts visually here: [VIDEO_URL]"
+*   pinterest_post.bat -> Copies your video link and opens the Pin Builder.
+
+--------------------------------------------------------------------------------
+4. DAILY RETENTION VIDEO FORMULA
+--------------------------------------------------------------------------------
+Keep your video editing tight to ensure high watch-time:
+*   The Hook: First 15 seconds must contain dramatic voice details and a sub-bass boom.
+*   Scene Transitions: Swap images every 11 to 12 seconds (matching narration beats).
+*   Visual Motion: Apply "Slow Zoom" (Ken Burns) effect on all static images.
+*   Subtitles: Generate auto-captions in Clipchamp and style them with large bold 
+    fonts (Impact/Montserrat) and a neon green or cyan color outline.
+*   Background Music: Low-volume space ambient/synth track set to 5% volume.
+
+--------------------------------------------------------------------------------
+5. DAILY VIDEO TRACKER & GROWTH LOG
+--------------------------------------------------------------------------------
+Use this section to log your daily uploads, promotional channels, and views. 
+Copy and paste this template below for every new video:
+
+--- DATE: 2026-07-11 ---
+*   Video Title: They Swore These UAP Files Didn't Exist. They Lied.
+*   Video URL: https://youtu.be/EVjwGT9KMvo
+*   Reddit Posted: [ ] UAP  [ ] UFOB  [ ] aliens  [ ] ufo
+*   Twitter Reply Posted: [ ] Jeremy Corbell  [ ] Ross Coulthart  [ ] Black Vault
+*   Pinterest Pin Posted: [ ] Yes  [ ] No
+*   Shorts Loopback Linked: [ ] Yes  [ ] No
+*   24-Hour Views: ___________
+*   7-Day Views: ___________
+*   Lessons / Notes: ___________________________________________________________
+
+--- DATE: 2026-07-12 ---
+*   Video Title: The Pentagon’s Secret Mach 6 Phantom: SR-72 Project Mayhem
+*   Video URL: https://youtu.be/qNWMogUf4aQ
+*   Reddit Posted: [ ] UAP  [ ] UFOB  [ ] aliens  [ ] ufo
+*   Twitter Reply Posted: [ ] Jeremy Corbell  [ ] Ross Coulthart  [ ] Black Vault
+*   Pinterest Pin Posted: [ ] Yes  [ ] No
+*   Shorts Loopback Linked: [ ] Yes  [ ] No
+*   24-Hour Views: ___________
+*   7-Day Views: ___________
+*   Lessons / Notes: ___________________________________________________________
+
+--------------------------------------------------------------------------------
+6. DAILY TREND RESEARCH LINKS (Where to get video ideas)
+--------------------------------------------------------------------------------
+Open these 5 links daily to see what is trending in the USA *right now* across 
+news, tech, celebrities, pop culture, and events:
+
+1.  Google Trends USA (Real-time and Daily Search Volume):
+    https://trends.google.com/trends/trendingsearches/realtime?geo=US
+    https://trends.google.com/trends/trendingsearches/daily?geo=US
+    *   (The absolute authority on what millions of Americans are searching for)
+
+2.  Twitter/X Trending Topics (US Explore Page):
+    https://x.com/explore/tabs/trending
+    *   (Shows breaking news and viral discussions in real-time)
+
+3.  Reddit Popular Feed:
+    https://www.reddit.com/r/popular/
+    *   (Shows what memes, stories, and news are currently blowing up on the internet)
+
+4.  YouTube US Trending Feed:
+    https://www.youtube.com/feed/trending
+    *   (Shows which video formats and topics are getting millions of views today)
+
+5.  TikTok US Trends (Creative Center):
+    https://ads.tiktok.com/business/creativecenter/trends/popular/pc/en
+    *   (Shows trending audio, hashtags, and viral short-form concepts in the US)
+
+--------------------------------------------------------------------------------
+================================================================================

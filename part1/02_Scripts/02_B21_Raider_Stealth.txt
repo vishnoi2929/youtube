@@ -1,0 +1,88 @@
+TITLE: The Pentagon’s Newest Ghost: Why the B-21 Raider Terrifies Modern Radars.
+STYLE: Cinematic Industrial Tech Style (Dark, Metallic, Neon Accents)
+VOICE: ElevenLabs Free Plan (Adam/Antoni), CapCut Built-in TTS ("Narrator"), or Windows Clipchamp TTS
+
+=========================================
+ELEVENLABS VOICE SCRIPT (Copy-Paste Ready)
+=========================================
+
+It is the most closely guarded weapon system on the planet. [Pause]
+
+The U.S. military calls it the B21 Raider. [Pause]
+
+But behind closed doors at Edwards Air Force Base... [Pause]
+
+Declassified intelligence suggests this bomber isn't just stealthy. [Pause]
+
+It is designed to be completely invisible. [Pause]
+
+You need to see this. [Pause]
+
+For decades, the Pentagon relied on the B2 Spirit. [Pause]
+
+But modern radar technology has caught up. [Pause]
+
+China and Russia have developed low-frequency radars that can spot traditional stealth. [Pause]
+
+The response? [Pause] Project Raider. [Pause]
+
+Developed in absolute secrecy, the B21 has a smaller profile than any heavy bomber in history. [Pause]
+
+But the real secret lies in its skin. [Pause]
+
+Declassified research shows the B21 uses an advanced, multi-layer radar-absorbent material. [Pause]
+
+It doesn't just block radar waves. [Pause] It absorbs and dissipates them. [Pause]
+
+Even its physical geometry has been optimized to deflect electromagnetic signatures. [Pause]
+
+On its radar profile... it looks no larger than a small bird. [Pause]
+
+During its recent secret test flights over the Mojave Desert... [Pause]
+
+Aviation spotters reported the bomber performing maneuvers that should be impossible for an aircraft of its size. [Pause]
+
+Some analysts suggest it uses an active signature management system. [Pause]
+
+An onboard computer that dynamically alters the plane’s radar profile depending on where the enemy radar is pointing. [Pause]
+
+In plain English: it adapts in real-time to remain invisible. [Pause]
+
+The Air Force plans to build at least one hundred of these ghosts. [Pause]
+
+Each one costing over seven hundred million dollars. [Pause]
+
+Why the sudden rush? [Pause] Geopolitical tensions are red-hot. [Pause]
+
+And the U.S. needs a weapon that can penetrate the world's most heavily defended airspaces undetected. [Pause]
+
+The B21 Raider is that weapon. [Pause]
+
+A six-generation ghost designed to dominate the skies before the enemy even knows it's there. [Pause]
+
+Is the B21 Raider the ultimate stealth weapon, or is modern radar already finding ways to defeat it? [Pause]
+
+Let me know your thoughts in the comments. [Pause]
+
+Subscribe to The US Wire for the next intelligence briefing. [Pause]
+
+Stay curious. [Pause]
+
+=========================================
+MIDJOURNEY IMAGE PROMPTS (Cinematic Tech Style)
+=========================================
+
+PROMPT 1:
+A cinematic, dark, atmospheric photo of the B-21 Raider stealth bomber parked in a highly secured Area 51 hangar at night. Sleek flying-wing design, glowing neon cyan floor grids, volumetric hangar lighting casting sharp shadows, industrial cyberpunk aesthetic, 8k, aspect ratio 16:9 --ar 16:9
+
+PROMPT 2:
+A fighter pilot's POV looking out of a cockpit window at dusk, tracking a sleek white B-21 Raider flying wing gliding silently over the Mojave desert mountains. Golden hour sunset lighting, high realism, dramatic shadows, aviation documentary style --ar 16:9
+
+PROMPT 3:
+A futuristic high-tech radar tracking station screen displaying 3D green wireframes of stealth bombers. Glare reflecting on the glass screen, a dark silhouette of a military operator, neon orange alerts blinking, cyber security interface, ultra-detailed --ar 16:9
+
+PROMPT 4:
+An extreme close-up of a high-tech metallic composite material skin of a stealth bomber, showing micro-layers absorbing glowing neon blue radar wave lines. Abstract tech demonstration, hyper-realistic, macro shot, sci-fi military technology --ar 16:9
+
+PROMPT 5:
+A wide shot of a B-21 Raider stealth bomber taking off from a military runway into a dark storm-cloud sky, dramatic lightning illuminating the fuselage, orange engine exhaust glow, epic cinematic scale, professional aviation photography --ar 16:9

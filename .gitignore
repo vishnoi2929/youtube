@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Media Files
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Chrome Session Profile Cache
+chrome_session_profile_v2/
+clipboard.lock
+
+# IDE and Project Caches
+.vscode/
+.idea/
+.gradle/
+*.salive
+
+# Logs
+*.log
